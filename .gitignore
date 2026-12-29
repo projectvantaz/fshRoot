@@ -1,0 +1,21 @@
+# Local machine config and signing secrets
+local.properties
+*.jks
+*.keystore
+
+# Build output
+.gradle/
+.kotlin/
+.cxx/
+build/
+app/build/
+tools/.build/
+fsh.apk
+*.idsig
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+*.log
+*.hprof

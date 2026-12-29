@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FshTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fsh_bg</item>
+        <item name="android:colorAccent">#FFFFFF</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">#F5F5F5</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="android:windowAnimationStyle">@style/FshWindowAnim</item>
+    </style>
+    <style name="FshWindowAnim" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/fsh_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/fsh_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fsh_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/fsh_exit</item>
+    </style>
+</resources>

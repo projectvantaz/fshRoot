@@ -1,0 +1,10 @@
+Groot includes WADB (Wanda ADB) 1.0.2, an Android library for same-device
+wireless ADB pairing and shell sessions.
+  https://github.com/trinadhthatakula/WADB
+  Copyright Trinadh Thatakula. Licensed under the Apache License 2.0
+  (see Apache-2.0.txt).
+The bundled SPAKE2 implementation comes from Tely's Apache-licensed
+spake2-boringssl sources (see WADB-SPAKE2-LICENSE.txt and WADB-SPAKE2-NOTICE.txt).
+Groot also includes the Kotlin standard library 2.2.10 (Apache-2.0).
+The built-in KumperSU root runtime in the Quest 3S payload is GPL-3.0 software; the
+project README Credits name its source.

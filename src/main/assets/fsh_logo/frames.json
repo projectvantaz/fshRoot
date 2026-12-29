@@ -1,0 +1,9 @@
+{
+  "source": "logo.gif",
+  "source_sha256": "fb33964cf65d029e91823a88a1efbc125fd56f3bbd1f3cfa9638e2c96d26fc52",
+  "frame_count": 38,
+  "duration_ms": 50,
+  "width": 249,
+  "height": 140,
+  "frame_pattern": "frame_%02d.png"
+}
