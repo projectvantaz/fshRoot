@@ -1,0 +1,5 @@
+sdk.dir=C\:\\Users\\You\\AppData\\Local\\Android\\Sdk
+fsh.storeFile=app/fsh-release.jks
+fsh.storePassword=changeit
+fsh.keyAlias=fsh
+fsh.keyPassword=changeit
